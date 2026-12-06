@@ -19,7 +19,7 @@ TEXT = (
     "\n"
     "Cara: rebus daging dalam 2 liter air dengan api kecil selama 2,5 jam "
     "sampai empuk, lalu potong-potong. Haluskan bawang merah, bawang putih, "
-    "kemiri, kunyit, dan daging keluak, tumis sampai harum dan berminyak "
+    "kemiri, kunyit, dan daging keluak, tumis sampai harum dan pecah minyak "
     "sekitar 8 menit. Masukkan bumbu, serai, daun jeruk, dan lengkuas ke "
     "kuah, masak 20 menit lagi, bumbui garam dan gula.\n"
     "\n"
